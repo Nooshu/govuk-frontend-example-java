@@ -29,6 +29,8 @@
 >
 > This repository is released under the [MIT Licence](LICENSE). See the licence for the full terms.
 
+**Live demo:** <https://govuk-frontend-example-java-wktjy6gueq-nw.a.run.app/>
+
 **Specialised Java line** of the GDS-compliant frontend template: **Spring Boot + Thymeleaf** + **[GOV.UK Frontend](https://frontend.design-system.service.gov.uk/)** — **no** React/Vue/Angular/Svelte for UI. Official fixtures enable **100% HTML parity** testing of Java-rendered component HTML.
 
 **Stack:** Java 25 · Spring Boot 4.1 · Thymeleaf · Maven — see [`docs/tech-stack.md`](docs/tech-stack.md).
